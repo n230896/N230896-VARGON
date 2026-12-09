@@ -1,0 +1,369 @@
+
+:root {
+    --primary: #111111;
+    --secondary: #FFFFFF;
+    --accent: #D6C5AA;
+    --background: #F5F1EA;
+    --text: #171717;
+    --muted: #77736D;
+    --brown: #8A6042;
+    --light-grey: #E8E3DA;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.site-header {
+    width: 100%;
+    background: var(--primary);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 150px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.shop-button {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--primary);
+    padding: 11px 22px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.shop-button:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+.hero-section {
+    min-height: 85vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.88),
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.15)
+        ),
+        url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: var(--secondary);
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 90px;
+    padding-bottom: 110px;
+}
+
+.hero-subtitle {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-size: clamp(55px, 9vw, 115px);
+    line-height: 0.95;
+    font-weight: 900;
+    letter-spacing: -5px;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    max-width: 450px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #EEEEEE;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 15px 26px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    transition: var(--transition);
+}
+
+.primary-btn {
+    background: var(--accent);
+    color: var(--primary);
+    border: 1px solid var(--accent);
+}
+
+.primary-btn:hover {
+    background: var(--secondary);
+    border-color: var(--secondary);
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background: transparent;
+    color: var(--secondary);
+    border: 1px solid var(--accent);
+}
+
+.secondary-btn:hover {
+    background: var(--accent);
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
+.hero-bottom-text {
+    position: absolute;
+    bottom: 25px;
+    left: 5%;
+    right: 5%;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+section:not(.hero-section) {
+    padding: 85px 0;
+}
+
+section h2 {
+    font-size: 36px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: -1px;
+    margin-bottom: 25px;
+    color: var(--primary);
+}
+
+.about-section {
+    background: var(--background);
+}
+
+.products-section {
+    background: var(--secondary);
+}
+
+.pricing-section {
+    background: var(--background);
+}
+
+.find-us-section {
+    background: var(--light-grey);
+}
+
+.contact-section {
+    background: var(--secondary);
+}
+
+.site-footer {
+    background: var(--primary);
+    color: var(--secondary);
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.site-footer p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.site-footer p:last-child {
+    color: var(--accent);
+}
+
+button,
+input[type="submit"] {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+@media screen and (max-width: 900px) {
+    .site-header .container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-section {
+        min-height: 75vh;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .site-header {
+        padding: 12px 0;
+    }
+
+    .site-header .container {
+        gap: 12px;
+    }
+
+    .logo img {
+        width: 125px;
+        height: 45px;
+    }
+
+    .nav-links {
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .shop-button {
+        padding: 9px 16px;
+    }
+
+    .hero-section {
+        min-height: 75vh;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding-top: 65px;
+        padding-bottom: 85px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(48px, 13vw, 75px);
+        letter-spacing: -2px;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-btn {
+        padding: 13px 17px;
+        font-size: 10px;
+    }
+
+    .hero-bottom-text {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    section:not(.hero-section) {
+        padding: 60px 0;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+}
