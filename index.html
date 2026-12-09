@@ -1,131 +1,117 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-
-    <title>VARGON | Wear Your Identity</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
+    <title>VARGON Clothing Store</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header class="site-header">
-     <div class="container">
-            <a href="#home" class="logo">
-                <img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\images\images\logo.png.png" alt="VARGON Logo">
-            </a>
 
-            <nav class="navbar" aria-label="Main navigation">
+    <h1>VARGON CLOTHING STORE</h1>
 
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#products">Products</a></li>
-                    <li><a href="#pricing">Pricing</a></li>
-                    <li><a href="#find-us">Find Us</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+    <hr>
 
-            </nav>
-        <img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\images\hoodie-1.jpg.avif" alt="Menu Icon" class="menu-icon" id="menu-icon">
+    <center>
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#products">Products</a> |
+        <a href="#contact">Contact</a>
+    </center>
 
-            <div class="header-actions">
+    <hr>
 
-                <a href="#products" class="shop-button">
-                    Shop Now
-                </a>
+    <h2 id="home">Welcome to VARGON</h2>
 
-            </div>
+    <img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\logo.png.png" width="500" height="250">
 
-        </div>
+    <p>Welcome to VARGON. Find your favourite clothes at affordable prices.</p>
 
-    </header>
+    <hr>
 
-    <main>
+    <h2 id="about">About Us</h2>
 
-        <section id="home" class="hero-section">
+    <p>VARGON is a clothing brand. We provide stylish and comfortable clothes for everyone.</p>
 
-    <div class="hero-overlay"></div>
+    <hr>
 
-    <div class="container hero-content">
+    <h2>Our Categories</h2>
 
-        <p class="hero-subtitle">NEW COLLECTION 2026</p>
+    <h3>Men's Wear</h3>
+    <img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\men.jpg" width="200" height="200">
 
-        <h1>WEAR YOUR<br>IDENTITY.</h1>
+    <h3>Women's Wear</h3>
+    <img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\women.jpg" width="200" height="200">
 
-        <p class="hero-description">
-            Fashion is more than clothing.
-            It's an expression of who you are.
-        </p>
+    <h3>Unisex Wear</h3>
+    <img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\unisex.jpg" width="200" height="200">
 
-        <div class="hero-buttons">
+    <hr>
 
-            <a href="#products" class="hero-btn primary-btn">
-                EXPLORE COLLECTION
-            </a>
+    <h2 id="products">Our Products</h2>
 
-            <a href="#about" class="hero-btn secondary-btn">
-                OUR STORY
-            </a>
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Product</th>
+            <th>Image</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
 
-        </div>
+        <tr>
+            <td>T-Shirt</td>
+            <td><img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\tshirt-1.jpg.avif" width="100"></td>
+            <td>₹799</td>
+            <td><button onclick="addCart()">Add to Cart</button></td>
+        </tr>
 
-    </div>
+        <tr>
+            <td>Shirt</td>
+            <td><img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\photo-1598033129183-c4f50c736f10.avif" width="100"></td>
+            <td>₹1299</td>
+            <td><button onclick="addCart()">Add to Cart</button></td>
+        </tr>
 
-    <div class="hero-bottom-text">
-        <span>VARGON — EST. 2026</span>
-        <span>STYLE WITHOUT LIMITS</span>
-    </div>
+        <tr>
+            <td>Hoodie</td>
+            <td><img src="C:\Users\gova1\Desktop\E2S2\WT lab\Brandsite\images\hoodie-1.jpg.avif" width="100"></td>
+            <td>₹1799</td>
+            <td><button onclick="addCart()">Add to Cart</button></td>
+        </tr>
+    </table>
 
-</section>
+    <p>Cart Items: <span id="count">0</span></p>
 
+    <hr>
 
+    <h2 id="contact">Contact Us</h2>
 
-        <section id="about" class="about-section">
-            <div class="container">
-                <h2>About VARGON</h2>
-            </div>
-        </section>
+    <form onsubmit="return contactForm()">
 
+        Name:
+        <input type="text" required>
+        <br><br>
 
-        <section id="products" class="products-section">
-            <div class="container">
-                <h2>Our Collection</h2>
-            </div>
-        </section>
+        Email:
+        <input type="email" required>
+        <br><br>
 
+        Message:
+        <br>
+        <textarea required></textarea>
+        <br><br>
 
-        <section id="pricing" class="pricing-section">
-            <div class="container">
-                <h2>Our Pricing</h2>
-            </div>
-        </section>
+        <input type="submit" value="Submit">
 
+    </form>
 
-        <section id="find-us" class="find-us-section">
-            <div class="container">
-                <h2>Find Us</h2>
-                <h2>A Govardhana Nayudu</h2>
-                <h2>Contact : 9000612183</h2>
-            </div>
-        </section>
+    <hr>
 
+    <center>
+        <p>© 2026 VARGON Clothing Store</p>
+        <p>Thank You for Visiting!</p>
+    </center>
 
-        <section id="contact" class="contact-section">
-            <div class="container">
-                <h2>Contact Us</h2>
-            </div>
-        </section>
-
-    </main>
-
-
-    <footer class="site-footer">
-        <div class="container">
-            <p>&copy; 2026 VARGON. All Rights Reserved.</p>
-            <p>Wear Your Identity.</p>
-        </div>
-    </footer>
+    <script src="script.js"></script>
 
 </body>
 </html>
